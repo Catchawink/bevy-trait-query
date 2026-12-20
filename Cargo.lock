@@ -103,8 +103,7 @@ checksum = "c08606f8c3cbf4ce6ec8e28fb0014a2c086708fe954eaa885384a6165172e7e8"
 [[package]]
 name = "bevy"
 version = "0.20.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "78a6c6136c38a50f3d20069adb99064636afcb109cbdf27a00a8c1742f5d630c"
+source = "git+https://github.com/empathic-ai/bevy.git?branch=upgrade%2F0.20.1#49c07006c1f82849f6f096f5616812b2108bf8bb"
 dependencies = [
  "bevy_internal",
 ]
@@ -134,8 +133,7 @@ dependencies = [
 [[package]]
 name = "bevy_android"
 version = "0.20.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e06593a351f0220be555b4a2e2c4a8ff9173756791f245613fffb6b7904fae57"
+source = "git+https://github.com/empathic-ai/bevy.git?branch=upgrade%2F0.20.1#49c07006c1f82849f6f096f5616812b2108bf8bb"
 dependencies = [
  "android-activity",
 ]
@@ -143,8 +141,7 @@ dependencies = [
 [[package]]
 name = "bevy_app"
 version = "0.20.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2549c23ffdf3d3a49483c6716a3502b386f1f9fa523435630b733a77fa414e4f"
+source = "git+https://github.com/empathic-ai/bevy.git?branch=upgrade%2F0.20.1#49c07006c1f82849f6f096f5616812b2108bf8bb"
 dependencies = [
  "bevy_derive",
  "bevy_ecs",
@@ -161,8 +158,7 @@ dependencies = [
 [[package]]
 name = "bevy_derive"
 version = "0.20.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b7be8813fd429ff1237bcc5391d1abf4e88ca360302217125d76a1c3cb131b18"
+source = "git+https://github.com/empathic-ai/bevy.git?branch=upgrade%2F0.20.1#49c07006c1f82849f6f096f5616812b2108bf8bb"
 dependencies = [
  "bevy_macro_utils",
  "quote",
@@ -172,8 +168,7 @@ dependencies = [
 [[package]]
 name = "bevy_diagnostic"
 version = "0.20.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f3a243742d6d3ad9d4ae889b67b307f38a86179b46fadb3acabbdf8bf5d15535"
+source = "git+https://github.com/empathic-ai/bevy.git?branch=upgrade%2F0.20.1#49c07006c1f82849f6f096f5616812b2108bf8bb"
 dependencies = [
  "atomic-waker",
  "bevy_app",
@@ -188,8 +183,7 @@ dependencies = [
 [[package]]
 name = "bevy_ecs"
 version = "0.20.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9c546460b4e5dbe72a5e8fce733e9306f747d9a74fd0cd67842ee10831d09aa3"
+source = "git+https://github.com/empathic-ai/bevy.git?branch=upgrade%2F0.20.1#49c07006c1f82849f6f096f5616812b2108bf8bb"
 dependencies = [
  "arrayvec",
  "bevy_ecs_macros",
@@ -215,8 +209,7 @@ dependencies = [
 [[package]]
 name = "bevy_ecs_macro_logic"
 version = "0.20.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "eb57340122cc39ac36b9ed9c98745c3739dd88c5c89b117c9faf2828978b13f5"
+source = "git+https://github.com/empathic-ai/bevy.git?branch=upgrade%2F0.20.1#49c07006c1f82849f6f096f5616812b2108bf8bb"
 dependencies = [
  "bevy_macro_utils",
  "proc-macro2",
@@ -227,8 +220,7 @@ dependencies = [
 [[package]]
 name = "bevy_ecs_macros"
 version = "0.20.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2e50a452e8705504c04f80d359be23bcae829053ef58fdd17572d509a1f460b8"
+source = "git+https://github.com/empathic-ai/bevy.git?branch=upgrade%2F0.20.1#49c07006c1f82849f6f096f5616812b2108bf8bb"
 dependencies = [
  "bevy_ecs_macro_logic",
  "bevy_macro_utils",
@@ -240,8 +232,7 @@ dependencies = [
 [[package]]
 name = "bevy_input"
 version = "0.20.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b591d831373904c0d9dfc1dcd3083148d5a9bc7d3d54e26ec6686009c6568f0e"
+source = "git+https://github.com/empathic-ai/bevy.git?branch=upgrade%2F0.20.1#49c07006c1f82849f6f096f5616812b2108bf8bb"
 dependencies = [
  "bevy_app",
  "bevy_ecs",
@@ -256,8 +247,7 @@ dependencies = [
 [[package]]
 name = "bevy_internal"
 version = "0.20.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5c1402190b1de36b317af1e9ff4f2f03e5478f0f9d9ac84ccf2ef01fa1dd8182"
+source = "git+https://github.com/empathic-ai/bevy.git?branch=upgrade%2F0.20.1#49c07006c1f82849f6f096f5616812b2108bf8bb"
 dependencies = [
  "bevy_android",
  "bevy_app",
@@ -279,8 +269,7 @@ dependencies = [
 [[package]]
 name = "bevy_macro_utils"
 version = "0.20.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fdafa048d2bafad7fda1d5a207ab52a6513bbc3a778e5d9e6ab35ac6a41ae11d"
+source = "git+https://github.com/empathic-ai/bevy.git?branch=upgrade%2F0.20.1#49c07006c1f82849f6f096f5616812b2108bf8bb"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -291,8 +280,7 @@ dependencies = [
 [[package]]
 name = "bevy_math"
 version = "0.20.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "17b8450e5d05ddd0cbba76e439c769f030a354a685630b919301071943487294"
+source = "git+https://github.com/empathic-ai/bevy.git?branch=upgrade%2F0.20.1#49c07006c1f82849f6f096f5616812b2108bf8bb"
 dependencies = [
  "bevy_reflect",
  "derive_more",
@@ -307,8 +295,7 @@ dependencies = [
 [[package]]
 name = "bevy_platform"
 version = "0.20.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9c1280bc12c975ddb041b8341b005415024994477479861ea4490b9b7f9f6185"
+source = "git+https://github.com/empathic-ai/bevy.git?branch=upgrade%2F0.20.1#49c07006c1f82849f6f096f5616812b2108bf8bb"
 dependencies = [
  "foldhash",
  "futures-channel",
@@ -323,14 +310,12 @@ dependencies = [
 [[package]]
 name = "bevy_ptr"
 version = "0.20.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "845b9f43ea7e4be1a19b93673325d47c091df8e3a57a2cd30dd003d0972796be"
+source = "git+https://github.com/empathic-ai/bevy.git?branch=upgrade%2F0.20.1#49c07006c1f82849f6f096f5616812b2108bf8bb"
 
 [[package]]
 name = "bevy_reflect"
 version = "0.20.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "31e275d95c84140ae51d58a9e8cae5cf9ed687b59d10e69bfec8da480f5c667f"
+source = "git+https://github.com/empathic-ai/bevy.git?branch=upgrade%2F0.20.1#49c07006c1f82849f6f096f5616812b2108bf8bb"
 dependencies = [
  "assert_type_match",
  "bevy_platform",
@@ -353,8 +338,7 @@ dependencies = [
 [[package]]
 name = "bevy_reflect_derive"
 version = "0.20.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c1f0add6e1437551a7f26d22458b6eece9a3e38a5dba0a663a753ab4385d9bfc"
+source = "git+https://github.com/empathic-ai/bevy.git?branch=upgrade%2F0.20.1#49c07006c1f82849f6f096f5616812b2108bf8bb"
 dependencies = [
  "bevy_macro_utils",
  "indexmap",
@@ -367,8 +351,7 @@ dependencies = [
 [[package]]
 name = "bevy_shape"
 version = "0.20.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "bc07362ea41db62a442572757ec576239ba4644349df3c646685fc1c526e4608"
+source = "git+https://github.com/empathic-ai/bevy.git?branch=upgrade%2F0.20.1#49c07006c1f82849f6f096f5616812b2108bf8bb"
 dependencies = [
  "arrayvec",
  "bevy_math",
@@ -381,8 +364,7 @@ dependencies = [
 [[package]]
 name = "bevy_tasks"
 version = "0.20.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "84c634a7f09e9ccd26137a2f541ab670c84854a1af4107fecca1541cfcd1b466"
+source = "git+https://github.com/empathic-ai/bevy.git?branch=upgrade%2F0.20.1#49c07006c1f82849f6f096f5616812b2108bf8bb"
 dependencies = [
  "async-task",
  "atomic-waker",
@@ -397,8 +379,7 @@ dependencies = [
 [[package]]
 name = "bevy_time"
 version = "0.20.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e6f52269fa80326e6d0a9c6e53431fc448651d7fbbb719aa9dfbd4895369ef54"
+source = "git+https://github.com/empathic-ai/bevy.git?branch=upgrade%2F0.20.1#49c07006c1f82849f6f096f5616812b2108bf8bb"
 dependencies = [
  "bevy_app",
  "bevy_ecs",
@@ -410,8 +391,7 @@ dependencies = [
 [[package]]
 name = "bevy_transform"
 version = "0.20.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ef20be97ccdd905cc3f9b66dbea1108ac6bffb1bb9cf9d0b44acd057d10116e9"
+source = "git+https://github.com/empathic-ai/bevy.git?branch=upgrade%2F0.20.1#49c07006c1f82849f6f096f5616812b2108bf8bb"
 dependencies = [
  "bevy_app",
  "bevy_ecs",
@@ -426,8 +406,7 @@ dependencies = [
 [[package]]
 name = "bevy_utils"
 version = "0.20.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b1565ae7a124e68a39321620c5339eb501694357c40f50a74413034ed683cdf9"
+source = "git+https://github.com/empathic-ai/bevy.git?branch=upgrade%2F0.20.1#49c07006c1f82849f6f096f5616812b2108bf8bb"
 dependencies = [
  "bevy_platform",
  "disqualified",

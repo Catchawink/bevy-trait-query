@@ -10,8 +10,8 @@ license    = "MIT OR Apache-2.0"
 repository = "https://github.com/JoJoJet/bevy-trait-query/"
 
 [workspace.dependencies]
-bevy_app = { default-features = false, version = "^0.20" }
-bevy_ecs = { default-features = false, version = "^0.20" }
+bevy_app = { git = "https://github.com/empathic-ai/bevy.git", branch = "upgrade/0.20.1", default-features = false }
+bevy_ecs = { git = "https://github.com/empathic-ai/bevy.git", branch = "upgrade/0.20.1", default-features = false }
 tracing  = { default-features = false, version = "0.1.41" }
 
 # proc macro
@@ -22,7 +22,7 @@ quote                 = { version = "1.0.42" }
 syn                   = { features = ["full"], version = "2.0.111" }
 
 # dev deps
-bevy      = { default-features = false, version = "^0.20" }
+bevy      = { git = "https://github.com/empathic-ai/bevy.git", branch = "upgrade/0.20.1", default-features = false }
 criterion = { version = "0.8.1" }
 
 # lints copied from bevy upstream
